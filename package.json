@@ -1,0 +1,22 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "A module to pratice backend with node",
+  "keywords": [
+    "backend",
+    "node"
+  ],
+  "license": "ISC",
+  "author": "Aniket Thakur",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "gi": "^1.0.0",
+    "git": "^0.1.5"
+  }
+}
